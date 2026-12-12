@@ -4,6 +4,11 @@
    If something feels off, change the tokens first.
    Add a margin only as a last resort.
    ========================================================== */
+* {
+  /* remove this global visual aid block (only for demo purposes to see the margins/padding): */
+  border: 1px solid #ccc;
+  padding: 5px;
+}
 
 /* 1. Tokens: colours, fonts, spacing */
 :root {
@@ -22,7 +27,7 @@
   --gap: calc(var(--base) * 5);        /* 25px: between big blocks */
   --gap-small: calc(var(--base) * 3);  /* 15px: within a block */
 
-  --page-width: 960px;
+  --page-width: 980px;
 }
 
 /* 2. Reset: body only, text elements keep their defaults */
@@ -53,6 +58,7 @@ body {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--gap);
   align-items: start;
+  
 }
 
 /* collapse to one column on small screens */
