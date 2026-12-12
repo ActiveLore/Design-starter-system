@@ -94,7 +94,6 @@ article {
   padding: var(--gap);
 }
 
-
 /* notes: one grey column, divided by dashes instead of margins */
 .notes {
   background: var(--color-panel);
@@ -141,7 +140,7 @@ form {
 
 input, textarea, button {
   font: inherit;
-  padding: var(--base) var(--gap-small);
+  padding: var(--base);
 }
 
 /* HTML habits that CSS can't enforce:
