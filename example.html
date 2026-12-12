@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Starter example</title>
+  <link rel="stylesheet" href="starter.css">
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>Starter example</h1>
+      <nav aria-label="Main">
+        <a href="#notes">Notes</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="columns">
+      <section id="notes" class="notes">
+        <article>
+          <p>First note. A short line of text to fill the column.</p>
+          <p class="meta">Written on 12 Dec 2026</p>
+        </article>
+        <article>
+          <p>Second note. A dashed border divides the notes, with no margins needed.</p>
+          <p class="meta">Written on 11 Dec 2026</p>
+        </article>
+        <article>
+          <p>Third note. The last one has no border, so the column ends cleanly.</p>
+          <p class="meta">Written on 9 Dec 2026</p>
+        </article>
+      </section>
+
+      <div class="stack">
+        <section id="about" class="media">
+          <img src="placeholder.svg" alt="Grey placeholder square" width="200" height="200">
+          <p>The picture floats left and the text flows beside it. The section uses flow-root to contain the float.</p>
+        </section>
+
+        <section id="contact">
+          <h2>Contact</h2>
+          <form>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4"></textarea>
+            <button type="button">Send</button>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <section class="cards">
+      <article><h2>One</h2><p>These cards wrap by themselves.</p></article>
+      <article><h2>Two</h2><p>No media query is needed here.</p></article>
+      <article><h2>Three</h2><p>Narrow the window to try it.</p></article>
+    </section>
+
+    <footer>
+      <p class="meta">Example footer</p>
+    </footer>
+  </div>
+</body>
+</html>

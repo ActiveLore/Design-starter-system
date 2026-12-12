@@ -1,0 +1,140 @@
+/* ==========================================================
+   starter.css - an example of the design starter system
+   Order: tokens, reset, grid, flex, components.
+   If something feels off, change the tokens first.
+   Add a margin only as a last resort.
+   ========================================================== */
+
+/* 1. Tokens: colours, fonts, spacing */
+:root {
+  --color-text: #111;
+  --color-muted: #666;
+  --color-bg: #fff;
+  --color-panel: #edecea;
+  --color-line: #999;
+
+  --font-body: "Noto Sans", system-ui, sans-serif;
+  --font-size: clamp(1rem, 0.9rem + 0.5vw, 1.125rem);
+  --font-size-small: 0.75rem;
+
+  /* spacing derived from one fixed base */
+  --base: 5px;
+  --gap: calc(var(--base) * 5);        /* 25px: between big blocks */
+  --gap-small: calc(var(--base) * 3);  /* 15px: within a block */
+
+  --page-width: 960px;
+}
+
+/* 2. Reset: body only, text elements keep their defaults */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: var(--gap);      /* padding makes the inner space */
+  font-family: var(--font-body);
+  font-size: var(--font-size);
+  line-height: 1.5;
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+
+/* 3. Grid first */
+.page {
+  display: grid;
+  gap: var(--gap);
+  max-width: var(--page-width);
+  margin-inline: auto;      /* the one grid margin: centres the page */
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--gap);
+  align-items: start;
+}
+
+/* collapse to one column on small screens */
+@media (max-width: 640px) {
+  .columns {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* or: columns that wrap by themselves, no media query needed */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: var(--gap);
+}
+
+/* 4. Flexbox inside the grid */
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap-small);
+}
+
+/* 5. Components */
+
+/* notes: one grey column, divided by dashes instead of margins */
+.notes {
+  background: var(--color-panel);
+}
+
+.notes > article {
+  padding: var(--gap-small) var(--gap);
+  border-bottom: 2px dashed var(--color-line);
+}
+
+.notes > article:last-child {
+  border-bottom: 0;
+}
+
+.meta {
+  font-size: var(--font-size-small);
+  color: var(--color-muted);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* flow-root contains floats, instead of a clearfix */
+.media {
+  display: flow-root;
+}
+
+.media img {
+  float: left;
+  max-width: 40%;
+  padding-right: var(--gap-small);
+}
+
+/* forms: <label for="name"> goes with <input id="name"> */
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: var(--gap-small);
+}
+
+input, textarea, button {
+  font: inherit;
+  padding: var(--base) var(--gap-small);
+}
+
+/* HTML habits that CSS can't enforce:
+   - use section, article, nav, header, footer
+   - no inline styles or scripts
+   - headings sparingly, keep their default sizes where you can
+*/
