@@ -18,10 +18,12 @@ Easy to understand rules for a proper starter layout.
 14. Use HTML5 where possible: `section`, `article`, `nav`, `header`, `footer`.
 15. Avoid inline scripts and CSS.
 16. Think in rows and columns, and group things. A lot of horizontals next to verticals can fight each other.
-17. Pay attention to the Gestalt rules of proximity, similarity, closure, continuation and form.
+17. Pay attention to the Gestalt rules of proximity, similarity, closure, continuation and form. [1]
 18. Try not to fix a layout with margin hacks. If something feels off, change the root variables first.
 19. Use labels with `for` attributes near form fields.
 20. Use headings sparingly, and don't group them. They mark something important.
 21. `display: flow-root` is the newer version of the old hackish clearfix: it gives a div its own block formatting context.
 22. Use `clamp()` for sizes that scale with the screen within limits: `font-size: clamp(1rem, 0.9rem + 0.5vw, 1.25rem)`.
 23. Let columns wrap by themselves: `grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr))`.
+
+[1] https://en.wikipedia.org/wiki/Principles_of_grouping
