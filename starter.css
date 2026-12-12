@@ -84,6 +84,12 @@ nav {
 
 /* 5. Components */
 
+article {
+  background-color: var(--color-panel);
+  padding: var(--gap);
+}
+
+
 /* notes: one grey column, divided by dashes instead of margins */
 .notes {
   background: var(--color-panel);
