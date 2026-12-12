@@ -2,6 +2,22 @@
 
 Easy to understand rules for a proper starter layout.
 
+### Design choices
+
+> As general advice: less is often more, except for space.
+
+1. First make thumbnail sketches on paper to see how the intended design works when small.
+2. Then copy the design in a graphic editor and make it in black and white.
+3. If it looks good in tonal value, try adding colors slowly.
+4. When choosing colors, understand that colors will make it thematic: it narrows your options. 
+5. Less colors means broader options, i.e. the site can "hold" more.
+6. Use (white) space generously
+7. Try variations of grids, later on, we can use CSS grids to actually code it.
+
+### The CSS building
+
+> As general advice: create a `grid` first, and avoid adding margin hacks early on.
+
 1. Create root CSS tokens, including grid spacings, fonts and colours.
 2. Start with a grid.
 3. Then inside each grid use flexboxes.
