@@ -49,34 +49,34 @@ Easy to understand rules for a proper starter layout.
 Over the years I have come up with these guidelines for aiding the creative process:
 
 ```
-    Theme: create overview by aligning elements, create similarity.
-    Logo: Logos, Art Authority -> see emotion.
-    Emotion: What emotion/thought do you want to convey through art/photography?
-    Context: design/meaning changes when context changes
-    Contrast: dark against light or light against dark. (see tint/tone)
-    Uniformity: Create similarity.
-    Patterns: natural patterns create intricacies
-    Proportion: Proportionize, guides
-    Similarity: similar patterns/palettes add to one another
-    Tint/Shade: creates an emotion, atmosphere or taste
-    Color: Can be used to create (high/low) contrast
-    Swatch: Use golden mean: In between 5 to 8, or 8 to 2, where inside 2 one can produce a 5.
-    Tone: The strength of the emotion
-    Background: Unity, similarity
-    Pattern/Shape: a baseline, carrier for emotion: square vs round.
-    Comparison: never compare different items, respect context
-    Arrangement: a play between all the above items
-    Perspective: smaller things require more contrast to create clarity
-    Quality: Looks good in any situation, place or proportion
-    Scale: can you scale the art down and up, without losing the quality? (see quality/color)
-    Icon: Condensed information that sums up the whole.
-    Iconography: familiarity. -> discography.
-    Header: Logos + Background/Contrast + Expression + Typography = Summation.
-    Timeslot: a creative project takes at least 3 months (from start to finish)
-    Composition: arrange items on paper, before committing a concept.
-    Photography: Light placement, see tint/shade
-    Concept: create a concept, before doing the final art
-    Curating: Place similar items of a project next to each other, to curate them. (lightbox)
-    Post-processing: adjust by checking each item of the above list
-    Finalizing: further commit the concept, detailization, embellishing, typography
+Theme: create overview by aligning elements, create similarity.
+Logo: Logos, Art Authority -> see emotion.
+Emotion: What emotion/thought do you want to convey through art/photography?
+Context: design/meaning changes when context changes
+Contrast: dark against light or light against dark. (see tint/tone)
+Uniformity: Create similarity.
+Patterns: natural patterns create intricacies
+Proportion: Proportionize, guides
+Similarity: similar patterns/palettes add to one another
+Tint/Shade: creates an emotion, atmosphere or taste
+Color: Can be used to create (high/low) contrast
+Swatch: Use golden mean: In between 5 to 8, or 8 to 2, where inside 2 one can produce a 5.
+Tone: The strength of the emotion
+Background: Unity, similarity
+Pattern/Shape: a baseline, carrier for emotion: square vs round.
+Comparison: never compare different items, respect context
+Arrangement: a play between all the above items
+Perspective: smaller things require more contrast to create clarity
+Quality: Looks good in any situation, place or proportion
+Scale: can you scale the art down and up, without losing the quality? (see quality/color)
+Icon: Condensed information that sums up the whole.
+Iconography: familiarity. -> discography.
+Header: Logos + Background/Contrast + Expression + Typography = Summation.
+Timeslot: a creative project takes at least 3 months (from start to finish)
+Composition: arrange items on paper, before committing a concept.
+Photography: Light placement, see tint/shade
+Concept: create a concept, before doing the final art
+Curating: Place similar items of a project next to each other, to curate them. (lightbox)
+Post-processing: adjust by checking each item of the above list
+Finalizing: further commit the concept, detailization, embellishing, typography
 ```
