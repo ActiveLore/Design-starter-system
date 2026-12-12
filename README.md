@@ -1,6 +1,6 @@
 # Design starter system
 
-Easy to understand rules for a proper starter layout.
+Easy to understand guidelines for a proper starter layout.
 
 ### Design choices
 
