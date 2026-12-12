@@ -18,7 +18,7 @@ Easy to understand rules for a proper starter layout.
 
 > As general advice: create a `grid` first, and avoid adding margin hacks early on.
 
-1. Create root CSS tokens, including grid spacings, fonts and colours.
+1. Create root CSS tokens, including grid spacings, fonts and colors.
 2. Start with a grid.
 3. Then inside each grid use flexboxes.
 4. On small screens, collapse the grid to one column with a media query.
