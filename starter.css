@@ -16,15 +16,15 @@
   --color-line: #999;
 
   /* COMPUTED COLORS */
-  --default-blue: #3366cc;
+  --default-color: #3366cc;
   /* Tints and shades computed from default color */
-  --tint-blue:  color-mix(in oklab, var(--default-blue), white 50%);
-  --shade-blue: color-mix(in oklab, var(--default-blue), black 10%);
-  --tone-blue:  color-mix(in oklab, var(--default-blue), gray 20%);
+  --tint-color:  color-mix(in oklab, var(--default-color), white 50%);
+  --shade-color: color-mix(in oklab, var(--default-color), black 10%);
+  --tone-color:  color-mix(in oklab, var(--default-color), gray 20%);
   /* Relative: Keep hue and saturation, and add 10 to the lightness */
-  --relative-blue: hsl(from var(--default-blue) h s calc(l + 10));
+  --relative-color: hsl(from var(--default-color) h s calc(l + 10));
   /* In even steps */
-  --even-blue: oklch(from var(--default-blue) calc(l + 0.1) c h);
+  --even-color: oklch(from var(--default-color) calc(l + 0.1) c h);
   /* Shadows */
   --shadow: 2px 2px 2px 1px rgb(0 0 0 / 10%);
   
@@ -68,7 +68,7 @@ body {
   font-size: var(--font-size);
   line-height: 1.5;
   color: var(--color-text);
-  background: var(--default-blue);
+  background: var(--default-color);
 }
 
 /* 3. Grid first */
@@ -141,7 +141,7 @@ p:first-child {
 
 /* This is the only location we set equal padding gaps */
 article {
-  background-color: var(--even-blue);
+  background-color: var(--even-color);
   padding: var(--gap-large);
 }
 
@@ -156,7 +156,7 @@ article > p {
 }
 
 .notes > article {
-  border-bottom: 2px dashed var(--tint-blue);
+  border-bottom: 2px dashed var(--tint-color);
 }
 
 .notes > article:last-child {
@@ -191,8 +191,8 @@ input, textarea, button {
   font: inherit;
   color: var(--color-text);
   padding: var(--base);
-  background-color: var(--even-blue);
-  border: 1px solid var(--shade-blue);
+  background-color: var(--even-color);
+  border: 1px solid var(--shade-color);
   outline: none;
   box-shadow: var(--shadow);
 }
