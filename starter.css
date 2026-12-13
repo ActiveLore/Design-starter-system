@@ -204,6 +204,10 @@ input, textarea, button {
   box-shadow: var(--shadow);
 }
 
+textarea {
+  width: 100%;
+}
+
 button {
   border-radius: var(--radius-large);
   padding: var(--button-padding);
