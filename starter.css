@@ -42,6 +42,11 @@
   
   /* Reset margins, mainly for headings */
   --reset: 0px;
+  
+  /* Radius, if required */
+  --radius-small: 5px;
+  --radius-large: 10px;
+  --radius-image: 50%;
 }
 
 /* 2. Reset: body only, text elements keep their defaults */
