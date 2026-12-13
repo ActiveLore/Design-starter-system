@@ -30,7 +30,7 @@
   
   /* FONTS */
   --font-body: "Noto Sans", system-ui, sans-serif;
-  --font-size: clamp(0.8rem, 0.9rem + 0.5vw, 0.9rem);
+  --font-size: clamp(0.8rem, 0.7rem + 0.5vw, 0.9rem);
   --font-size-small: 0.75rem;
   --decoration: none;
   
@@ -51,7 +51,6 @@
   
   /* Radius, if required */
   --radius-small: 5px;
-  --radius-small: 7px;
   --radius-large: 10px;
   --radius-image: 50%;
 }
@@ -138,9 +137,13 @@ p {
   margin: 0;
 }
 
+p + p { 
+  margin-top: var(--gap-small); 
+}
+
 /* Works everywhere: pull up by half the leading */
-p:first-child {
-  margin-top: calc((1em - 1lh) / 2);
+@supports not (text-box: trim-both cap alphabetic) {
+  p:first-child { margin-top: calc((1em - 1lh) / 2); }
 }
 
 /* This is the only location we set equal padding gaps */
