@@ -28,7 +28,7 @@
   
   /* FONTS */
   --font-body: "Noto Sans", system-ui, sans-serif;
-  --font-size: clamp(1rem, 0.9rem + 0.5vw, 1.125rem);
+  --font-size: clamp(0.8rem, 0.9rem + 0.5vw, 0.9rem);
   --font-size-small: 0.75rem;
   --decoration: none;
   
@@ -37,6 +37,7 @@
   --gap: calc(var(--base) * 5);        /* 25px: between big blocks */
   --gap-large: calc(var(--base) * 7); 
   --gap-small: calc(var(--base) * 3);  /* 15px: within a block */
+  --gap-tiny: calc(var(--base) * 2);  
 
   --page-width: 980px;
   
@@ -45,6 +46,7 @@
   
   /* Radius, if required */
   --radius-small: 5px;
+  --radius-small: 7px;
   --radius-large: 10px;
   --radius-image: 50%;
 }
@@ -182,9 +184,16 @@ form {
 
 input, textarea, button {
   font: inherit;
+  color: var(--color-text);
   padding: var(--base);
   background-color: var(--even-blue);
   border: 1px solid var(--shade-blue);
+  outline: none;
+}
+
+button {
+  border-radius: var(--radius-large);
+  padding: var(--gap-tiny);
 }
 
 /* flow-root contains floats, instead of a clearfix */
