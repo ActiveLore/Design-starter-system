@@ -41,6 +41,10 @@ Easy to understand guidelines for a proper starter layout.
 21. `display: flow-root` is the newer version of the old hackish clearfix: it gives a div its own block formatting context.
 22. Use `clamp()` for sizes that scale with the screen within limits: `font-size: clamp(1rem, 0.9rem + 0.5vw, 1.25rem)`.
 23. Let columns wrap by themselves: `grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr))`.
+24. Use computed colors, with tint/shade/tone values as percentages with `color-mix()`, `hsl()` and `oklch()` from a base color to achieve a thematic color scheme with ease. In this way, you can set a main color, and derive all tints, shades and values from a single color. No more guessing.
+25. Properly reset all text margins on paragraphs with: `text-box: trim-both cap alphabetic; margin: 0;`
+
+See the CSS stylesheet for a good example of all these guidelines.
 
 [1] https://en.wikipedia.org/wiki/Principles_of_grouping
 

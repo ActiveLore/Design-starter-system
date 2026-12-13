@@ -4,29 +4,43 @@
    If something feels off, change the tokens first.
    Add a margin only as a last resort.
    ========================================================== */
-* {
-  /* remove this global visual aid block (only for demo purposes to see the margins/padding): */
-  border: 1px solid #ccc;
-}
 
 /* 1. Tokens: colours, fonts, spacing */
 :root {
-  --color-text: #111;
-  --color-muted: #666;
+
+  --color-text: #fff;
+  --color-muted: #dedede;
   --color-bg: #fff;
   --color-panel: #edecea;
   --color-line: #999;
 
+  /* COMPUTED COLORS */
+  --default-blue: #3366cc;
+  /* Tints and shades computed from default color */
+  --tint-blue:  color-mix(in oklab, var(--default-blue), white 50%);
+  --shade-blue: color-mix(in oklab, var(--default-blue), black 10%);
+  --tone-blue:  color-mix(in oklab, var(--default-blue), gray 20%);
+  /* Relative: Keep hue and saturation, and add 10 to the lightness */
+  --relative-blue: hsl(from var(--default-blue) h s calc(l + 10));
+  /* In even steps */
+  --even-blue: oklch(from var(--default-blue) calc(l + 0.1) c h);
+  
+  /* FONTS */
   --font-body: "Noto Sans", system-ui, sans-serif;
   --font-size: clamp(1rem, 0.9rem + 0.5vw, 1.125rem);
   --font-size-small: 0.75rem;
-
-  /* spacing derived from one fixed base */
+  --decoration: none;
+  
+  /* Spacing derived from one fixed base */
   --base: 5px;
   --gap: calc(var(--base) * 5);        /* 25px: between big blocks */
+  --gap-large: calc(var(--base) * 7); 
   --gap-small: calc(var(--base) * 3);  /* 15px: within a block */
 
   --page-width: 980px;
+  
+  /* Reset margins, mainly for headings */
+  --reset: 0px;
 }
 
 /* 2. Reset: body only, text elements keep their defaults */
@@ -41,7 +55,7 @@ body {
   font-size: var(--font-size);
   line-height: 1.5;
   color: var(--color-text);
-  background: var(--color-bg);
+  background: var(--default-blue);
 }
 
 /* 3. Grid first */
@@ -89,9 +103,39 @@ nav {
 
 /* 5. Components */
 
+
+h1, h2, h3 {
+  margin: var(--reset);
+  margin-bottom: var(--gap-small);
+  text-box: trim-both cap alphabetic;
+}
+
+a:link, a:visited, a:active {
+  color: var(--color-text);
+  text-decoration: var(--decoration);
+}
+
+p {
+  /* Reset the paragraphs first */
+  /* Only works in recent browsers i.e. 2026. */
+  text-box: trim-both cap alphabetic;
+  margin: 0;
+}
+
+/* Works everywhere: pull up by half the leading */
+p:first-child {
+  margin-top: calc((1em - 1lh) / 2);
+}
+
+/* This is the only location we set equal padding gaps */
 article {
-  background-color: var(--color-panel);
-  padding: var(--gap);
+  background-color: var(--even-blue);
+  padding: var(--gap-large);
+}
+
+/* Reset the article paragraphs left margin */
+article > p {
+  margin-left: var(--reset);
 }
 
 /* notes: one grey column, divided by dashes instead of margins */
@@ -100,8 +144,7 @@ article {
 }
 
 .notes > article {
-  padding: var(--gap-small) var(--gap);
-  border-bottom: 2px dashed var(--color-line);
+  border-bottom: 2px dashed var(--tint-blue);
 }
 
 .notes > article:last-child {
@@ -111,6 +154,7 @@ article {
 .meta {
   font-size: var(--font-size-small);
   color: var(--color-muted);
+  margin-top: var(--gap);
 }
 
 img {
@@ -119,15 +163,8 @@ img {
   height: auto;
 }
 
-/* flow-root contains floats, instead of a clearfix */
-.media {
-  display: flow-root;
-}
-
-.media img {
-  float: left;
-  max-width: 40%;
-  padding-right: var(--gap-small);
+table {
+  border-collapse: collapse;
 }
 
 /* forms: <label for="name"> goes with <input id="name"> */
@@ -141,6 +178,19 @@ form {
 input, textarea, button {
   font: inherit;
   padding: var(--base);
+  background-color: var(--even-blue);
+  border: 1px solid var(--shade-blue);
+}
+
+/* flow-root contains floats, instead of a clearfix */
+.media {
+  display: flow-root;
+}
+
+.media img {
+  float: left;
+  max-width: 40%;
+  padding-right: var(--gap-small);
 }
 
 /* HTML habits that CSS can't enforce:
