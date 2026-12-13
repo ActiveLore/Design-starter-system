@@ -3,6 +3,7 @@
    Order: tokens, reset, grid, flex, components.
    If something feels off, change the tokens first.
    Add a margin only as a last resort.
+   -> You can reuse this CSS everywhere as starter kit.
    ========================================================== */
 
 /* 1. Tokens: colours, fonts, spacing */
@@ -103,7 +104,6 @@ nav {
 
 /* 5. Components */
 
-
 h1, h2, h3 {
   margin: var(--reset);
   margin-bottom: var(--gap-small);
@@ -138,7 +138,7 @@ article > p {
   margin-left: var(--reset);
 }
 
-/* notes: one grey column, divided by dashes instead of margins */
+/* Notes: one colored column, divided by dashes instead of margins to follow the grouping guidelines */
 .notes {
   background: var(--color-panel);
 }
