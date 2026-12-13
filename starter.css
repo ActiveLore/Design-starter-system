@@ -192,7 +192,7 @@ input, textarea, button {
   max-width: 40%;
   padding-right: var(--gap-small);
 }
-
+ 
 /* HTML habits that CSS can't enforce:
    - use section, article, nav, header, footer
    - no inline styles or scripts
