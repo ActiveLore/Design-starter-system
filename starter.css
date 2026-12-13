@@ -112,6 +112,10 @@ nav {
   display: flex;
   flex-wrap: wrap;
   gap: var(--gap-small);
+  /* Often used: 
+    align-items: center;
+    justify-content: center;
+  */
 }
 
 /* 5. Components */
