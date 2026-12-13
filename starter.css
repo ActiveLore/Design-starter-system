@@ -25,6 +25,8 @@
   --relative-blue: hsl(from var(--default-blue) h s calc(l + 10));
   /* In even steps */
   --even-blue: oklch(from var(--default-blue) calc(l + 0.1) c h);
+  /* Shadows */
+  --shadow: 2px 2px 2px 1px rgb(0 0 0 / 10%);
   
   /* FONTS */
   --font-body: "Noto Sans", system-ui, sans-serif;
@@ -39,6 +41,9 @@
   --gap-small: calc(var(--base) * 3);  /* 15px: within a block */
   --gap-tiny: calc(var(--base) * 2);  
 
+  /* Button padding */
+  --button-padding: calc(var(--base) * 1.5) calc(var(--base) * 2.5);   
+  
   --page-width: 980px;
   
   /* Reset margins, mainly for headings */
@@ -189,11 +194,12 @@ input, textarea, button {
   background-color: var(--even-blue);
   border: 1px solid var(--shade-blue);
   outline: none;
+  box-shadow: var(--shadow);
 }
 
 button {
   border-radius: var(--radius-large);
-  padding: var(--gap-tiny);
+  padding: var(--button-padding);
 }
 
 /* flow-root contains floats, instead of a clearfix */
