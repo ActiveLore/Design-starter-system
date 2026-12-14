@@ -39,7 +39,7 @@
   
   /* FONTS */
   --font-size: clamp(var(--font-size-body), 0.7rem + 0.5vw, var(--font-size-body));
-  --font-size-small: calc(var(--font-size) - 0.15rem);
+  --font-size-small: calc(var(--font-size-body) - 0.15rem);
   --decoration: none;
   
   /* Spacing derived from one fixed base */
