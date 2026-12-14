@@ -9,27 +9,24 @@
 /* 1. Tokens: colours, fonts, spacing */
 :root {
 
-  --color-text: #fff;
-  --color-muted: #dedede;
-  --color-bg: #000;
-  --color-panel: #edecea;
-  --color-line: #999;
+  --page-width: 980px;
+  --default-color: #3366cc;
   /* background glow */
-  --glow: color-mix(in srgb, var(--color-bg) 30%, transparent);
   --glowsize: 33vmax;
+  --color-bg: #000;
+  --glow: color-mix(in srgb, var(--color-bg) 30%, transparent);
    
   /* COMPUTED COLORS */
-  --default-color: #3366cc;
   /* Tints and shades computed from default color */
-  --tint-color:  color-mix(in oklab, var(--default-color), white 50%);
+  --tint-color:  color-mix(in oklab, var(--default-color), white 90%);
   --shade-color: color-mix(in oklab, var(--default-color), black 10%);
-  --tone-color:  color-mix(in oklab, var(--default-color), gray 20%);
+  --tone-color:  color-mix(in oklab, var(--default-color), black 5%);
   /* Relative: Keep hue and saturation, and add 10 to the lightness */
   --relative-color: hsl(from var(--default-color) h s calc(l + 10));
   /* In even steps */
   --even-color: oklch(from var(--default-color) calc(l + 0.1) c h);
   /* Shadows */
-  --shadow: 2px 2px 2px 1px rgb(0 0 0 / 10%);
+  --shadow: 2px 2px 2px 1px color-mix(in srgb, var(--color-bg) 10%, transparent);
   
   /* FONTS */
   --font-body: "Noto Sans", system-ui, sans-serif;
@@ -46,8 +43,6 @@
 
   /* Button padding */
   --button-padding: calc(var(--base) * 1.5) calc(var(--base) * 2.5);   
-  
-  --page-width: 980px;
   
   /* Reset margins, mainly for headings */
   --reset: 0px;
@@ -69,7 +64,7 @@ body {
   font-family: var(--font-body);
   font-size: var(--font-size);
   line-height: 1.5;
-  color: var(--color-text);
+  color: var(--tint-color);
   min-height: 100vh;
   background-color:  var(--default-color);
   background-image: radial-gradient(
@@ -172,11 +167,11 @@ article > p {
 
 /* Notes: one colored column, divided by dashes instead of margins to follow the grouping guidelines */
 .notes {
-  background: var(--color-panel);
+  background: var(--tone-color);
 }
 
 .notes > article {
-  border-bottom: 2px dashed var(--tint-color);
+  border-bottom: 2px dashed var(--tone-color);
 }
 
 .notes > article:last-child {
@@ -185,7 +180,7 @@ article > p {
 
 .meta {
   font-size: var(--font-size-small);
-  color: var(--color-muted);
+  color: var(--tone-color);
   margin-top: var(--gap);
 }
 
