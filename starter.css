@@ -14,7 +14,10 @@
   --color-bg: #fff;
   --color-panel: #edecea;
   --color-line: #999;
-
+  /* background glow */
+  --glow: color-mix(in srgb, var(--color-bg) 50%, transparent);
+  --glowsize: 66vmax;
+  
   /* COMPUTED COLORS */
   --default-color: #3366cc;
   /* Tints and shades computed from default color */
@@ -67,7 +70,17 @@ body {
   font-size: var(--font-size);
   line-height: 1.5;
   color: var(--color-text);
-  background: var(--default-color);
+  min-height: 100vh;
+  background-color:  var(--default-color);
+  background-image: radial-gradient(
+    circle,
+    var(--glow) 0,
+    color-mix(in srgb, var(--glow) 70%, transparent) calc(var(--glowsize) * 0.25),
+    color-mix(in srgb, var(--glow) 35%, transparent) calc(var(--glowsize) * 0.5),
+    color-mix(in srgb, var(--glow) 10%, transparent) calc(var(--glowsize) * 0.75),
+    transparent var(--glowsize)
+  );
+  background-attachment: fixed;
 }
 
 /* 3. Grid first */
