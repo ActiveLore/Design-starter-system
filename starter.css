@@ -180,7 +180,7 @@ article > p {
 
 .meta {
   font-size: var(--font-size-small);
-  color: var(--tone-color);
+  color: var(--tint-color);
   margin-top: var(--gap);
 }
 
