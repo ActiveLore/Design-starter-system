@@ -2,6 +2,8 @@
 
 Easy to understand guidelines for a proper starter layout.
 
+Live example: https://activelore.github.io/Design-starter-system/ss
+
 ### Design choices
 
 > As general advice: less is often more, except for space.
