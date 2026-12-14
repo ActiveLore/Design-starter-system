@@ -15,8 +15,8 @@
   --color-panel: #edecea;
   --color-line: #999;
   /* background glow */
-  --glow: color-mix(in srgb, var(--color-bg) 50%, transparent);
-  --glowsize: 66vmax;
+  --glow: color-mix(in srgb, var(--color-bg) 30%, transparent);
+  --glowsize: 33vmax;
    
   /* COMPUTED COLORS */
   --default-color: #3366cc;
