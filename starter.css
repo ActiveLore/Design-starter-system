@@ -17,7 +17,7 @@
   /* background glow */
   --glow: color-mix(in srgb, var(--color-bg) 50%, transparent);
   --glowsize: 66vmax;
-  
+   
   /* COMPUTED COLORS */
   --default-color: #3366cc;
   /* Tints and shades computed from default color */
