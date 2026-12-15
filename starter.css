@@ -9,7 +9,7 @@
 /* 1. Tokens: colors, fonts, spacing */
 :root {
 
-  /* Only 22 tokens to change! */
+  /* Only 24 tokens to change! */
   --page-width: 980px;
   --base-gap: 5px;
   --default-color: #003366;
@@ -20,7 +20,7 @@
   --color-tint-medium-percentage: 50%;
   --color-tone-percentage: 5%;
   --color-shade-percentage: 10%;
-  --color-relative-percentage: 10%;
+  --color-relative-percentage: 10; /* lightness points, no % sign */
   --color-even-percentage: 0.1;
   --shadow-percentage: 20%;
   --shadow-size: 2px;
@@ -60,8 +60,8 @@
   /* FONTS */
   --font-size: clamp(var(--font-size-body), 0.7rem + 0.5vw, var(--font-size-body));
   --font-size-small: calc(var(--font-size-body) - 0.15rem);
-  --line-height-small: calc(var(--line-height) - 0.15rem);
-  --line-height-large: calc(var(--line-height) + 0.3rem);
+  --line-height-small: calc(var(--line-height) - 0.15);
+  --line-height-large: calc(var(--line-height) + 0.3);
   
   /* Spacing derived from one fixed base */
   --gap: calc(var(--base-gap) * 5);        /* 25px: between big blocks */
@@ -86,6 +86,7 @@ body {
   line-height: var(--line-height);
   color: var(--color-tint);
   min-height: 100vh;
+  min-height: 100dvh;
   background-color:  var(--default-color);
   background-image: radial-gradient(
     circle,
@@ -154,7 +155,7 @@ h1, h2, h3 {
 }
 
 a:link, a:visited, a:active {
-  color: var(--color-text);
+  color: var(--color-tint);
   text-decoration: var(--decoration);
 }
 
@@ -224,12 +225,18 @@ form {
 
 input, textarea, button {
   font: inherit;
-  color: var(--color-text);
+  color: var(--color-tint);
   padding: var(--base-gap);
   background-color: var(--color-even);
   border: 1px solid var(--color-shade);
   outline: none;
   box-shadow: var(--shadow);
+}
+
+/* Visible keyboard focus (replaces outline: none above) */
+:is(input, textarea, button, a):focus-visible {
+  outline: 2px solid var(--color-tint);
+  outline-offset: 2px;
 }
 
 textarea {
