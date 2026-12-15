@@ -9,10 +9,12 @@
 /* 1. Tokens: colours, fonts, spacing */
 :root {
 
-  /* Only 6 variables to change! */
+  /* Only 8 variables to change! */
   --page-width: 980px;
   --default-color: #003366;
   --color-bg: #000033; /* radial and shadows */
+  --color-mix-high: white; /* Create tints */
+  --color-mix-low: purple; /* Create tones */
   --base-gap: 5px;
   --font-body: "Noto Sans", system-ui, sans-serif;
   --font-size-body: 0.9rem;
@@ -27,10 +29,10 @@
   --glow: color-mix(in srgb, var(--color-bg) 50%, transparent);
    
   /* Tints and shades computed from two default colors */
-  --tint-color:  color-mix(in oklab, var(--default-color), white 90%); /* mixed in 90% white */
-  --tint-color-low:  color-mix(in oklab, var(--default-color), white 50%); /* mixed in 50% white */
-  --shade-color: color-mix(in oklab, var(--default-color), purple 10%); /* mixed in 10% purple */
-  --tone-color:  color-mix(in oklab, var(--default-color), purple 5%); /* mixed in 5% purple */
+  --tint-color:  color-mix(in oklab, var(--default-color), var(--color-mix-high) 90%); /* mixed in 90% white */
+  --tint-color-low:  color-mix(in oklab, var(--default-color), var(--color-mix-high) 50%); /* mixed in 50% white */
+  --shade-color: color-mix(in oklab, var(--default-color), var(--color-mix-low) 10%); /* mixed in 10% purple */
+  --tone-color:  color-mix(in oklab, var(--default-color), var(--color-mix-low) 5%); /* mixed in 5% purple */
   /* Alternative relative: Keep hue and saturation, and add 10 to the lightness */
   --relative-color: hsl(from var(--default-color) h s calc(l + 10));
   /* Alternative: In even steps */
