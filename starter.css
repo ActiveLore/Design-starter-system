@@ -9,15 +9,16 @@
 /* 1. Tokens: colors, fonts, spacing */
 :root {
 
-  /* Only 24 tokens to change! */
-  --page-width: 980px;
-  --base-gap: 5px;
+  /* Only 25 tokens to change! */
+  --page-width: 60rem;
+  --cards-width: 15rem;
+  --base-gap: 0.33rem;
   --default-color: #003366; /* main color, all other colors derive from this one */
   --color-bg: #000033; /* radial and shadows */
   --color-mix-high: white; /* to create tints with */
   --color-mix-low: purple; /* to create tones with */
-  --color-tint-percentage: 90%;
-  --color-tint-medium-percentage: 70%;
+  --color-tint-percentage: 90%; /* Set to 0% for black text, 100% is white. */
+  --color-tint-medium-percentage: 60%;
   --color-tone-percentage: 5%;
   --color-shade-percentage: 10%;
   --color-relative-points: 10; /* lightness points, no % sign */
@@ -58,8 +59,8 @@
   --shadow: var(--shadow-size) var(--shadow-size) var(--shadow-size) calc(var(--shadow-size) / 2) color-mix(in srgb, var(--color-bg) var(--shadow-percentage), transparent);
   
   /* FONTS */
-  --font-size: clamp(var(--font-size-body), 0.7rem + 0.5vw, var(--font-size-body));
-  --font-size-small: calc(var(--font-size-body) - 0.15rem);
+  --font-size: clamp(var(--font-size-body), 0.7rem + 0.1vw, calc(var(--font-size-body) + 0.15rem));
+  --font-size-small: clamp(calc(var(--font-size-body) - 0.15rem), 0.7rem + 0.1vw, calc(var(--font-size-body) + 0.5rem));
   --line-height-small: calc(var(--line-height) - 0.15);
   --line-height-large: calc(var(--line-height) + 0.3);
   
@@ -123,7 +124,7 @@ body {
 /* Or: columns that wrap by themselves, no media query needed */
 .cards {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(var(--cards-width), 100%), 1fr));
   gap: var(--gap);
 }
 
