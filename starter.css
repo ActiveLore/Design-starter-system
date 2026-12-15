@@ -9,10 +9,10 @@
 /* 1. Tokens: colors, fonts, spacing */
 :root {
 
-  /* Only 25 tokens to change! */
-  --page-width: 60rem;
+  /* Only 22 tokens to change! */
+  --page-width: 60rem; /* set to relatives, to avoid fixed pixels */
   --cards-width: 15rem;
-  --base-gap: 0.33rem;
+  --base-gap: 0.30rem; /* about 5px */
   --default-color: #003366; /* main color, all other colors derive from this one */
   --color-bg: #000033; /* radial and shadows */
   --color-mix-high: white; /* to create tints with */
@@ -31,11 +31,7 @@
   --font-size-body: 0.9rem;
   --line-height: 1.5;
   --decoration: none;
-  --reset: 0px; /* Reset margins, mainly for headings */
-  /* Radius, if required */
-  --radius-small: 5px;
-  --radius-large: 10px;
-  --radius-image: 50%;
+  --reset: 0rem; /* Reset margins, mainly for headings */
   
   /* 
      Nothing really needs to change below, 
@@ -58,20 +54,26 @@
   /* Shadows */
   --shadow: var(--shadow-size) var(--shadow-size) var(--shadow-size) calc(var(--shadow-size) / 2) color-mix(in srgb, var(--color-bg) var(--shadow-percentage), transparent);
   
-  /* FONTS */
+  /* Fonts */
   --font-size: clamp(var(--font-size-body), 0.7rem + 0.1vw, calc(var(--font-size-body) + 0.15rem));
-  --font-size-small: clamp(calc(var(--font-size-body) - 0.15rem), 0.7rem + 0.1vw, calc(var(--font-size-body) + 0.5rem));
+  --font-size-small: clamp(calc(var(--font-size-body) - 0.15rem), 0.5rem + 0.1vw, calc(var(--font-size-body) + 0.1rem));
   --line-height-small: calc(var(--line-height) - 0.15);
   --line-height-large: calc(var(--line-height) + 0.3);
   
   /* Spacing derived from one fixed base */
-  --gap: calc(var(--base-gap) * 5);        /* 25px: between big blocks */
-  --gap-large: calc(var(--base-gap) * 7); 
-  --gap-small: calc(var(--base-gap) * 3);  /* 15px: within a block */
-  --gap-tiny: calc(var(--base-gap) * 2);  
+  --gap: calc(var(--base-gap) * 5);        /* ~25px: between big blocks */
+  --gap-large: calc(var(--base-gap) * 7);  /* ~35px: within a block */
+  --gap-small: calc(var(--base-gap) * 3);  /* ~15px: within a block */
+  --gap-tiny: calc(var(--base-gap) * 2);   /* ~10px: within a block */
 
   /* Button padding */
-  --button-padding: calc(var(--base-gap) * 1.5) calc(var(--base-gap) * 2.5);   
+  --button-padding: calc(var(--base-gap) * 1.5) calc(var(--base-gap) * 2.5); 
+  
+  /* Radius, if required */
+  --radius-small: var(--base-gap);
+  --radius-large: calc(var(--base-gap) * 2);
+  --radius-image: 50%;
+  
 }
 
 /* 2. Reset: body only, text elements keep their defaults */
