@@ -9,7 +9,7 @@
 /* 1. Tokens: colors, fonts, spacing */
 :root {
 
-  /* Only 22 tokens to change! */
+  /* Only 23 tokens to change! */
   --page-width: 60rem; /* set to relatives, to avoid fixed pixels */
   --cards-width: 15rem;
   --base-gap: 0.30rem; /* about 5px */
@@ -17,20 +17,21 @@
   --color-bg: #000033; /* radial and shadows */
   --color-mix-high: white; /* to create tints with */
   --color-mix-low: purple; /* to create tones with */
-  --color-tint-percentage: 90%; /* Set to 0% for black text, 100% is white. */
+  --color-tint-percentage: 90%; /* set it to 0% for black text, 100% is white. */
   --color-tint-medium-percentage: 60%;
   --color-tone-percentage: 5%;
   --color-shade-percentage: 10%;
   --color-relative-points: 10; /* lightness points, no % sign */
   --color-even-points: 0.1;
   --shadow-percentage: 20%;
-  --shadow-size: 2px;
+  --shadow-size: 0.15rem;
   --glow-percentage: 50%;
   --glow-radius: 33vmax;
   --font-body: "Noto Sans", system-ui, sans-serif;
   --font-size-body: 0.9rem;
   --line-height: 1.5;
   --decoration: none;
+  --border-style: dashed;
   --reset: 0rem; /* Reset margins, mainly for headings */
   
   /* 
@@ -194,7 +195,7 @@ article > p {
 }
 
 .notes > article {
-  border-bottom: 2px dashed var(--color-tone);
+  border-bottom: 2px var(--border-style) var(--color-tone);
 }
 
 .notes > article:last-child {
