@@ -165,13 +165,13 @@ p {
   margin: var(--reset);
 }
 
-p + p { 
-  margin-top: var(--gap-small); 
-}
-
 /* Works everywhere: pull up by half the leading */
 @supports not (text-box: trim-both cap alphabetic) {
   p:first-child { margin-top: calc((1em - 1lh) / 2); }
+}
+
+p + p { 
+  margin-top: var(--gap-small); 
 }
 
 /* This is the only location we set equal padding gaps */
