@@ -9,8 +9,9 @@
 /* 1. Tokens: colors, fonts, spacing */
 :root {
 
-  /* Only 15 tokens to change! */
+  /* Only 22 tokens to change! */
   --page-width: 980px;
+  --base-gap: 5px;
   --default-color: #003366;
   --color-bg: #000033; /* radial and shadows */
   --color-mix-high: white; /* Create tints */
@@ -19,12 +20,21 @@
   --color-tint-medium-percentage: 50%;
   --color-tone-percentage: 5%;
   --color-shade-percentage: 10%;
+  --color-relative-percentage: 10%;
+  --color-even-percentage: 0.1;
   --shadow-percentage: 20%;
-  --base-gap: 5px;
+  --shadow-size: 2px;
+  --glow-percentage: 50%;
+  --glow-radius: 33vmax;
   --font-body: "Noto Sans", system-ui, sans-serif;
   --font-size-body: 0.9rem;
   --line-height: 1.5;
   --decoration: none;
+  --reset: 0px; /* Reset margins, mainly for headings */
+  /* Radius, if required */
+  --radius-small: 5px;
+  --radius-large: 10px;
+  --radius-image: 50%;
   
   /* 
      Nothing really needs to change below, 
@@ -32,20 +42,20 @@
   */
   
   /* Background glow radial */
-  --glowsize: 33vmax;
-  --glow: color-mix(in srgb, var(--color-bg) 50%, transparent);
+  --glowsize: var(--glow-radius);
+  --glow: color-mix(in srgb, var(--color-bg) var(--glow-percentage), transparent);
    
   /* Tints and shades computed from two default colors */
-  --tint-color:  color-mix(in oklab, var(--default-color), var(--color-mix-high) var(--color-tint-percentage)); /* mixed in 90% white */
-  --tint-color-medium:  color-mix(in oklab, var(--default-color), var(--color-mix-high) var(--color-tint-medium-percentage)); /* mixed in 50% white */
-  --shade-color: color-mix(in oklab, var(--default-color), var(--color-mix-low) var(--color-shade-percentage)); /* mixed in 10% purple */
-  --tone-color:  color-mix(in oklab, var(--default-color), var(--color-mix-low) var(--color-tone-percentage)); /* mixed in 5% purple */
+  --color-tint:  color-mix(in oklab, var(--default-color), var(--color-mix-high) var(--color-tint-percentage)); /* mixed in 90% white */
+  --color-tint-medium:  color-mix(in oklab, var(--default-color), var(--color-mix-high) var(--color-tint-medium-percentage)); /* mixed in 50% white */
+  --color-shade: color-mix(in oklab, var(--default-color), var(--color-mix-low) var(--color-shade-percentage)); /* mixed in 10% purple */
+  --color-tone:  color-mix(in oklab, var(--default-color), var(--color-mix-low) var(--color-tone-percentage)); /* mixed in 5% purple */
   /* Alternative relative: Keep hue and saturation, and add 10 to the lightness */
-  --relative-color: hsl(from var(--default-color) h s calc(l + 10));
-  /* Alternative: In even steps */
-  --even-color: oklch(from var(--default-color) calc(l + 0.1) c h);
+  --color-relative: hsl(from var(--default-color) h s calc(l + var(--color-relative-percentage)));
+  /* Alternative: in even steps */
+  --color-even: oklch(from var(--default-color) calc(l + var(--color-even-percentage)) c h);
   /* Shadows */
-  --shadow: 2px 2px 2px 1px color-mix(in srgb, var(--color-bg) var(--shadow-percentage), transparent);
+  --shadow: var(--shadow-size) var(--shadow-size) var(--shadow-size) calc(var(--shadow-size) / 2) color-mix(in srgb, var(--color-bg) var(--shadow-percentage), transparent);
   
   /* FONTS */
   --font-size: clamp(var(--font-size-body), 0.7rem + 0.5vw, var(--font-size-body));
@@ -61,14 +71,6 @@
 
   /* Button padding */
   --button-padding: calc(var(--base-gap) * 1.5) calc(var(--base-gap) * 2.5);   
-  
-  /* Reset margins, mainly for headings */
-  --reset: 0px;
-  
-  /* Radius, if required */
-  --radius-small: 5px;
-  --radius-large: 10px;
-  --radius-image: 50%;
 }
 
 /* 2. Reset: body only, text elements keep their defaults */
@@ -82,7 +84,7 @@ body {
   font-family: var(--font-body);
   font-size: var(--font-size);
   line-height: var(--line-height);
-  color: var(--tint-color);
+  color: var(--color-tint);
   min-height: 100vh;
   background-color:  var(--default-color);
   background-image: radial-gradient(
@@ -174,7 +176,7 @@ p + p {
 
 /* This is the only location we set equal padding gaps */
 article {
-  background-color: var(--even-color);
+  background-color: var(--color-even);
   padding: var(--gap-large);
 }
 
@@ -185,11 +187,11 @@ article > p {
 
 /* Notes: one colored column, divided by dashes instead of margins to follow the grouping guidelines */
 .notes {
-  background: var(--tone-color);
+  background: var(--color-tone);
 }
 
 .notes > article {
-  border-bottom: 2px dashed var(--tone-color);
+  border-bottom: 2px dashed var(--color-tone);
 }
 
 .notes > article:last-child {
@@ -198,7 +200,7 @@ article > p {
 
 .meta {
   font-size: var(--font-size-small);
-  color: var(--tint-color-medium);
+  color: var(--color-tint-medium);
   margin-top: var(--gap);
 }
 
@@ -224,8 +226,8 @@ input, textarea, button {
   font: inherit;
   color: var(--color-text);
   padding: var(--base-gap);
-  background-color: var(--even-color);
-  border: 1px solid var(--shade-color);
+  background-color: var(--color-even);
+  border: 1px solid var(--color-shade);
   outline: none;
   box-shadow: var(--shadow);
 }
