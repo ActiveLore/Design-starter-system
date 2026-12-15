@@ -32,7 +32,7 @@
   --line-height: 1.5;
   --decoration: none;
   --border-style: dashed;
-  --reset: 0rem; /* Reset margins, mainly for headings */
+  --reset: 0rem; /* reset margins, mainly for headings */
   
   /* 
      Nothing really needs to change below, 
