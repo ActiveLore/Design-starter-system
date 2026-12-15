@@ -20,8 +20,8 @@
   --color-tint-medium-percentage: 50%;
   --color-tone-percentage: 5%;
   --color-shade-percentage: 10%;
-  --color-relative-percentage: 10; /* lightness points, no % sign */
-  --color-even-percentage: 0.1;
+  --color-relative-points: 10; /* lightness points, no % sign */
+  --color-even-points: 0.1;
   --shadow-percentage: 20%;
   --shadow-size: 2px;
   --glow-percentage: 50%;
@@ -51,9 +51,9 @@
   --color-shade: color-mix(in oklab, var(--default-color), var(--color-mix-low) var(--color-shade-percentage)); /* mixed in 10% purple */
   --color-tone:  color-mix(in oklab, var(--default-color), var(--color-mix-low) var(--color-tone-percentage)); /* mixed in 5% purple */
   /* Alternative relative: Keep hue and saturation, and add 10 to the lightness */
-  --color-relative: hsl(from var(--default-color) h s calc(l + var(--color-relative-percentage)));
+  --color-relative: hsl(from var(--default-color) h s calc(l + var(--color-relative-points)));
   /* Alternative: in even steps */
-  --color-even: oklch(from var(--default-color) calc(l + var(--color-even-percentage)) c h);
+  --color-even: oklch(from var(--default-color) calc(l + var(--color-even-points)) c h);
   /* Shadows */
   --shadow: var(--shadow-size) var(--shadow-size) var(--shadow-size) calc(var(--shadow-size) / 2) color-mix(in srgb, var(--color-bg) var(--shadow-percentage), transparent);
   
