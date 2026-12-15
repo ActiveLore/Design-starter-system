@@ -12,12 +12,12 @@
   /* Only 24 tokens to change! */
   --page-width: 980px;
   --base-gap: 5px;
-  --default-color: #003366;
+  --default-color: #003366; /* main color, all other colors derive from this one */
   --color-bg: #000033; /* radial and shadows */
-  --color-mix-high: white; /* Create tints */
-  --color-mix-low: purple; /* Create tones */
+  --color-mix-high: white; /* to create tints with */
+  --color-mix-low: purple; /* to create tones with */
   --color-tint-percentage: 90%;
-  --color-tint-medium-percentage: 50%;
+  --color-tint-medium-percentage: 70%;
   --color-tone-percentage: 5%;
   --color-shade-percentage: 10%;
   --color-relative-points: 10; /* lightness points, no % sign */
@@ -85,7 +85,6 @@ body {
   font-size: var(--font-size);
   line-height: var(--line-height);
   color: var(--color-tint);
-  min-height: 100vh;
   min-height: 100dvh;
   background-color:  var(--default-color);
   background-image: radial-gradient(
