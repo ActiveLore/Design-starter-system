@@ -2,7 +2,7 @@
 
 Easy to understand guidelines for a proper starter layout.
 
-Live example: https://activelore.github.io/Design-starter-system/
+Live example: https://flaneurette.github.io/Design-starter-system/
 
 ### Design choices
 
