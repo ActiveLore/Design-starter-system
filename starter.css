@@ -17,7 +17,7 @@
   --color-bg: #000033; /* radial and shadows */
   --color-mix-high: white; /* to create tints with */
   --color-mix-low: purple; /* to create tones with */
-  --color-tint-percentage: 90%; /* set it to 0% for black text, 100% is white. */
+  --color-tint-percentage: 90%; /* tints the color mix high */
   --color-tint-medium-percentage: 60%;
   --color-tone-percentage: 5%;
   --color-shade-percentage: 10%;
